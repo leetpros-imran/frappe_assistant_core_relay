@@ -191,8 +191,5 @@ ignore = [
 [tool.bench.frappe-dependencies]
 frappe = ">=15.0.0,<17.0.0"
 
-# The FAC Chat SPA. Its build also writes the Desk widget to public/chat/widget-app.
-[tool.bench.assets]
-build_dir = "./frappe_assistant_core/chat/frontend"
-out_dir = "./frappe_assistant_core/public/chat/spa"
-index_html_path = "./frappe_assistant_core/www/copilot.html"
+# Demo fork: the FAC Chat SPA is prebuilt and committed (the bench runs Node 18),
+# so there is no [tool.bench.assets] build here.

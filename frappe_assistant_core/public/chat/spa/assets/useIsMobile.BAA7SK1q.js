@@ -1,0 +1,1 @@
+import{ct as e,it as t,vn as n}from"./runtime-core.esm-bundler.Dvi4JVUl.js";function r(r=768){let i=n(!1),a=n(!1);function o(){let e=window.innerWidth;i.value=e<r,a.value=e>=r&&e<1024}return e(()=>{o(),window.addEventListener(`resize`,o)}),t(()=>{window.removeEventListener(`resize`,o)}),{isMobile:i,isTablet:a}}export{r as t};

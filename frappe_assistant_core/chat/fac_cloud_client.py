@@ -100,6 +100,11 @@ def get_fac_cloud_client(timeout: float | None = None) -> AssistantRuntimeClient
         >>> if client:
         ...     models = client.list_available_models()
     """
+    # Demo fork: no FAC Cloud. Every turn goes to the external worker.
+    from frappe_assistant_core.chat.demo_relay import DemoClient
+
+    return DemoClient(timeout=timeout)
+
     settings = frappe.get_single("FAC Chat Settings")
 
     if settings.registration_status != "Registered":

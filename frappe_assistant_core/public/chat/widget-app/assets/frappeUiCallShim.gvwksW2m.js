@@ -1,0 +1,1 @@
+import{n as e}from"./_core.CbX482l6.js";var t=(t,n={})=>e(t,n);export{t as call};

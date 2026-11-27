@@ -264,6 +264,10 @@ def _get_cached_or_fetch_capabilities(caps_cache: dict) -> dict | None:
     Note: Does NOT update the cache here — this may run in a worker thread.
     The caller (main thread) is responsible for calling _update_capabilities_cache.
     """
+    # Demo fork: no FAC Cloud to ask.
+    from frappe_assistant_core.chat.demo_relay import demo_capabilities
+
+    return demo_capabilities(_default_capabilities())
     # Check cache
     cached_json = caps_cache.get("cached_capabilities")
     cached_at = caps_cache.get("capabilities_cached_at")

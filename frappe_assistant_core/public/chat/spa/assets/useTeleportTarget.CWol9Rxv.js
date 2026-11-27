@@ -1,0 +1,1 @@
+import{J as e}from"./runtime-core.esm-bundler.Dvi4JVUl.js";var t=Symbol(`fac-teleport-target`);function n(){return e(t,`body`)}export{n as t};

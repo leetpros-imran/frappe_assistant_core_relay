@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="csrf-token" content="">
+  <title>FAC Chat</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/frappe_assistant_core/chat/widget/favicon.svg">
+  <!-- Installable app (PWA): see public/manifest.webmanifest and src/sw.js. -->
+  <link rel="manifest" href="/assets/frappe_assistant_core/chat/spa/manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/frappe_assistant_core/chat/spa/icons/apple-touch-icon-180.png">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FBFAF8">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#16150F">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="FAC Chat">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <!-- Email-verification deep link: capture the token and strip it from the
+       URL before ANY module script (including vue-router) loads. Classic
+       inline scripts in <head> execute before module scripts in <body>, so
+       this is the earliest point in the page lifecycle. The captured token
+       is read once by App.vue from the bracket lookup below.
+
+       Avoid the substring dot-underscore-underscore anywhere in this block
+       — Frappe's safe-render guard rejects any template containing that
+       sequence outright (see frappe/utils/jinja.py::render_template). That
+       is why the global is set via bracket lookup
+       `window["__facoVerifyToken"]` instead of attribute access. -->
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var action = params.get("action");
+        if (action === "verify_email") {
+          var token = params.get("verify_token");
+          if (!token) return;
+          window["__facoVerifyToken"] = token;
+          params.delete("action");
+          params.delete("verify_token");
+        } else if (action === "resume_registration") {
+          var promo = params.get("promotion_token");
+          if (!promo) return;
+          window["__facoPromotionToken"] = promo;
+          params.delete("action");
+          params.delete("promotion_token");
+        } else {
+          return;
+        }
+        var query = params.toString();
+        var clean = window.location.pathname + (query ? "?" + query : "") + window.location.hash;
+        window.history.replaceState({}, "", clean);
+      } catch (e) { /* fall through with no token captured */ }
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/frappe_assistant_core/chat/spa/assets/index.DP31UCw0.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/runtime-core.esm-bundler.Dvi4JVUl.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/runtime-dom.esm-bundler.C8iQrdy6.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/pinia.B1Mc_w-F.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/asyncToGenerator.BVcl5FgL.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/devtools-EWN81iOl.D_xu7-7X.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/logger.DWAUsdhB.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/objectSpread2.BmonrgTA.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/client.R4TWgO0m.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/usageSignals.DLi5vExh.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/rolldown-runtime.XKyaHtl9.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/objectWithoutProperties.CjlH8YfO.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/preload-helper.WA02zsa5.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/userStore.D7VqI_o8.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/useToast.DqF3GQfx.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/FacoRobot.CYuxE0AL.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/_plugin-vue_export-helper.BDNMzG2s.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/useTeleportTarget.CWol9Rxv.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/assertClassBrand.BPR86GRP.js">
+  <link rel="modulepreload" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/marked.esm.DyxnIWUz.js">
+  <link rel="stylesheet" crossorigin href="/assets/frappe_assistant_core/chat/spa/assets/index.C3IzXEGl.css">
+</head>
+<body>
+  <div id="app"></div>
+
+          <script>
+              {% for key in boot %}
+              window["{{ key }}"] = {{ boot[key] | tojson }};
+              {% endfor %}
+          </script>
+          </body>
+          
+</html>

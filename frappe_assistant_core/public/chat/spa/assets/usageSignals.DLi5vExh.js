@@ -1,0 +1,1 @@
+import{vn as e}from"./runtime-core.esm-bundler.Dvi4JVUl.js";var t=e(0),n=e(0);function r(){t.value+=1}function i(){n.value+=1}export{n as i,r as n,i as r,t};

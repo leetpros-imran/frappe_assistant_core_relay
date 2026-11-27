@@ -1,0 +1,1 @@
+var e=()=>{},t={error:(...e)=>console.error(`[FACO]`,...e),warn:(...e)=>console.warn(`[FACO]`,...e),info:e,debug:e,log:e};export{t};
