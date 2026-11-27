@@ -1,0 +1,1450 @@
+{
+  "_ExpandableArtifact.NtIiaTCt.js": {
+    "file": "assets/ExpandableArtifact.NtIiaTCt.js",
+    "name": "ExpandableArtifact",
+    "imports": [
+      "_preload-helper.BMu6p42G.js",
+      "_runtime-core.esm-bundler.B5e6V932.js",
+      "src/widget/panel/main.js"
+    ],
+    "dynamicImports": [
+      "src/components/chat/artifact/ArtifactModal.vue"
+    ]
+  },
+  "__core.CbX482l6.js": {
+    "file": "assets/_core.CbX482l6.js",
+    "name": "_core",
+    "imports": [
+      "_logger.DWAUsdhB.js"
+    ]
+  },
+  "_arc.mqMFpF4N.js": {
+    "file": "assets/arc.mqMFpF4N.js",
+    "name": "arc",
+    "imports": [
+      "_path.fybaL0A-.js",
+      "_dist.-ZAtSSxn.js"
+    ]
+  },
+  "_array.BifhSqXX.js": {
+    "file": "assets/array.BifhSqXX.js",
+    "name": "array"
+  },
+  "_channel.3Xh2XBMi.js": {
+    "file": "assets/channel.3Xh2XBMi.js",
+    "name": "channel",
+    "imports": [
+      "_chunk-DU6HZSFF.IolsZquu.js"
+    ]
+  },
+  "_chunk-2Q5K7J3B.gDnPODNN.js": {
+    "file": "assets/chunk-2Q5K7J3B.gDnPODNN.js",
+    "name": "chunk-2Q5K7J3B",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js"
+    ]
+  },
+  "_chunk-4HAMMTFA.CowzGdfO.js": {
+    "file": "assets/chunk-4HAMMTFA.CowzGdfO.js",
+    "name": "chunk-4HAMMTFA",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_rough.esm.BdPdU-VR.js"
+    ]
+  },
+  "_chunk-5VM5RSS4.TOl2eSYi.js": {
+    "file": "assets/chunk-5VM5RSS4.TOl2eSYi.js",
+    "name": "chunk-5VM5RSS4",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js"
+    ]
+  },
+  "_chunk-75Z2AOVW.CSfXUcth.js": {
+    "file": "assets/chunk-75Z2AOVW.CSfXUcth.js",
+    "name": "chunk-75Z2AOVW",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_dist.-ZAtSSxn.js"
+    ]
+  },
+  "_chunk-DU6HZSFF.IolsZquu.js": {
+    "file": "assets/chunk-DU6HZSFF.IolsZquu.js",
+    "name": "chunk-DU6HZSFF",
+    "imports": [
+      "_preload-helper.BMu6p42G.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "src/widget/panel/main.js"
+    ],
+    "dynamicImports": [
+      "node_modules/katex/dist/katex.mjs"
+    ]
+  },
+  "_chunk-F27PBJKO.CNaVhi3J.js": {
+    "file": "assets/chunk-F27PBJKO.CNaVhi3J.js",
+    "name": "chunk-F27PBJKO",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_dist.-ZAtSSxn.js"
+    ]
+  },
+  "_chunk-FOHPRMQF.BJYpqlB0.js": {
+    "file": "assets/chunk-FOHPRMQF.BJYpqlB0.js",
+    "name": "chunk-FOHPRMQF",
+    "imports": [
+      "src/widget/panel/main.js"
+    ]
+  },
+  "_chunk-GMAD6QVW.CZHXxTqE.js": {
+    "file": "assets/chunk-GMAD6QVW.CZHXxTqE.js",
+    "name": "chunk-GMAD6QVW",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "_chunk-GVQU2GXP.DNrqn8gP.js": {
+    "file": "assets/chunk-GVQU2GXP.DNrqn8gP.js",
+    "name": "chunk-GVQU2GXP",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js"
+    ]
+  },
+  "_chunk-IMKFNOWR.CCguV3lP.js": {
+    "file": "assets/chunk-IMKFNOWR.CCguV3lP.js",
+    "name": "chunk-IMKFNOWR",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "src/components/chat/MermaidDiagram.vue",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "_chunk-JWPE2WC7.8F2Hykcr.js": {
+    "file": "assets/chunk-JWPE2WC7.8F2Hykcr.js",
+    "name": "chunk-JWPE2WC7",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js"
+    ]
+  },
+  "_chunk-L3NEJ4N5.EQDvhj10.js": {
+    "file": "assets/chunk-L3NEJ4N5.EQDvhj10.js",
+    "name": "chunk-L3NEJ4N5",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_rough.esm.BdPdU-VR.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js"
+    ]
+  },
+  "_chunk-OSK3NFVY.CpQkqvk9.js": {
+    "file": "assets/chunk-OSK3NFVY.CpQkqvk9.js",
+    "name": "chunk-OSK3NFVY",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_line.BtNvN1kz.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_rough.esm.BdPdU-VR.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js"
+    ]
+  },
+  "_chunk-P2QGCYS3.BKKOBbIs.js": {
+    "file": "assets/chunk-P2QGCYS3.BKKOBbIs.js",
+    "name": "chunk-P2QGCYS3",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_chunk-DU6HZSFF.IolsZquu.js"
+    ]
+  },
+  "_chunk-POPQ4Y6H.CSrMP9yD.js": {
+    "file": "assets/chunk-POPQ4Y6H.CSrMP9yD.js",
+    "name": "chunk-POPQ4Y6H",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js"
+    ]
+  },
+  "_chunk-PWAF6VOD.CYVq9RiM.js": {
+    "file": "assets/chunk-PWAF6VOD.CYVq9RiM.js",
+    "name": "chunk-PWAF6VOD",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js"
+    ]
+  },
+  "_chunk-SHT3W25Y.C62S_Qpf.js": {
+    "file": "assets/chunk-SHT3W25Y.C62S_Qpf.js",
+    "name": "chunk-SHT3W25Y",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_channel.3Xh2XBMi.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-5VM5RSS4.TOl2eSYi.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "src/components/chat/MermaidDiagram.vue",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "_chunk-SVP7TREG.aT53-RD3.js": {
+    "file": "assets/chunk-SVP7TREG.aT53-RD3.js",
+    "name": "chunk-SVP7TREG",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "_chunk-TICWLB2K.ByHm_i8y.js": {
+    "file": "assets/chunk-TICWLB2K.ByHm_i8y.js",
+    "name": "chunk-TICWLB2K",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-5VM5RSS4.TOl2eSYi.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "src/components/chat/MermaidDiagram.vue",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "_chunk-XXDRQBXY.Dc5eRvVR.js": {
+    "file": "assets/chunk-XXDRQBXY.Dc5eRvVR.js",
+    "name": "chunk-XXDRQBXY",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js"
+    ]
+  },
+  "_chunk-Y2CYZVJY.DsF7k-Jl.js": {
+    "file": "assets/chunk-Y2CYZVJY.DsF7k-Jl.js",
+    "name": "chunk-Y2CYZVJY"
+  },
+  "_cytoscape.esm.DhoIAgGw.js": {
+    "file": "assets/cytoscape.esm.DhoIAgGw.js",
+    "name": "cytoscape.esm"
+  },
+  "_dagre.DIMYfF6S.js": {
+    "file": "assets/dagre.DIMYfF6S.js",
+    "name": "dagre",
+    "imports": [
+      "_graphlib.U2qWOteH.js"
+    ]
+  },
+  "_defaultLocale.BFoDCU3G.js": {
+    "file": "assets/defaultLocale.BFoDCU3G.js",
+    "name": "defaultLocale"
+  },
+  "_dist.-ZAtSSxn.js": {
+    "file": "assets/dist.-ZAtSSxn.js",
+    "name": "dist",
+    "imports": [
+      "src/widget/panel/main.js"
+    ]
+  },
+  "_graphlib.U2qWOteH.js": {
+    "file": "assets/graphlib.U2qWOteH.js",
+    "name": "graphlib"
+  },
+  "_i18n.Ck3J7PG3.js": {
+    "file": "assets/i18n.Ck3J7PG3.js",
+    "name": "i18n"
+  },
+  "_init.C-OQMol4.js": {
+    "file": "assets/init.C-OQMol4.js",
+    "name": "init"
+  },
+  "_line.BtNvN1kz.js": {
+    "file": "assets/line.BtNvN1kz.js",
+    "name": "line",
+    "imports": [
+      "_path.fybaL0A-.js",
+      "_array.BifhSqXX.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js"
+    ]
+  },
+  "_linear.p4pQgZ-l.js": {
+    "file": "assets/linear.p4pQgZ-l.js",
+    "name": "linear",
+    "imports": [
+      "_src.Co18VCch.js",
+      "_defaultLocale.BFoDCU3G.js",
+      "_init.C-OQMol4.js"
+    ]
+  },
+  "_logger.DWAUsdhB.js": {
+    "file": "assets/logger.DWAUsdhB.js",
+    "name": "logger"
+  },
+  "_mermaid-parser.core.CAei_dMh.js": {
+    "file": "assets/mermaid-parser.core.CAei_dMh.js",
+    "name": "mermaid-parser.core",
+    "imports": [
+      "_preload-helper.BMu6p42G.js",
+      "_chunk-FOHPRMQF.BJYpqlB0.js"
+    ],
+    "dynamicImports": [
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/info-A6RAGUB7.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/packet-AYTQ26CC.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/pie-WAS4IAKB.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/treeView-Q6P3EWNA.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/architecture-7GRP2DOG.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/gitGraph-4MIJSDKK.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/eventmodeling-NTZA5JFV.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/radar-RG4KPBEZ.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-74A4TZTK.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-ebnf-LZEXJU2U.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-abnf-HS5TGJTU.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-peg-WCYAUIDC.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/treemap-WGGIJYW6.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/wardley-WFR3VGLG.mjs",
+      "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/cynefin-OW5HDTMX.mjs"
+    ]
+  },
+  "_ordinal.BAxfPAgN.js": {
+    "file": "assets/ordinal.BAxfPAgN.js",
+    "name": "ordinal",
+    "imports": [
+      "_init.C-OQMol4.js"
+    ]
+  },
+  "_path.fybaL0A-.js": {
+    "file": "assets/path.fybaL0A-.js",
+    "name": "path"
+  },
+  "_preload-helper.BMu6p42G.js": {
+    "file": "assets/preload-helper.BMu6p42G.js",
+    "name": "preload-helper"
+  },
+  "_rough.esm.BdPdU-VR.js": {
+    "file": "assets/rough.esm.BdPdU-VR.js",
+    "name": "rough.esm"
+  },
+  "_runtime-core.esm-bundler.B5e6V932.js": {
+    "file": "assets/runtime-core.esm-bundler.B5e6V932.js",
+    "name": "runtime-core.esm-bundler"
+  },
+  "_session.CLMZ6g8L.js": {
+    "file": "assets/session.CLMZ6g8L.js",
+    "name": "session",
+    "imports": [
+      "_logger.DWAUsdhB.js"
+    ]
+  },
+  "_src.Co18VCch.js": {
+    "file": "assets/src.Co18VCch.js",
+    "name": "src",
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "build/frappeUiCallShim.js": {
+    "file": "assets/frappeUiCallShim.gvwksW2m.js",
+    "name": "frappeUiCallShim",
+    "src": "build/frappeUiCallShim.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "__core.CbX482l6.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/architecture-7GRP2DOG.mjs": {
+    "file": "assets/architecture-7GRP2DOG.OLzlyPXQ.js",
+    "name": "architecture-7GRP2DOG",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/architecture-7GRP2DOG.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/cynefin-OW5HDTMX.mjs": {
+    "file": "assets/cynefin-OW5HDTMX.CMm-mJh7.js",
+    "name": "cynefin-OW5HDTMX",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/cynefin-OW5HDTMX.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/eventmodeling-NTZA5JFV.mjs": {
+    "file": "assets/eventmodeling-NTZA5JFV.DnkiKNnY.js",
+    "name": "eventmodeling-NTZA5JFV",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/eventmodeling-NTZA5JFV.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/gitGraph-4MIJSDKK.mjs": {
+    "file": "assets/gitGraph-4MIJSDKK.pgtHh0gB.js",
+    "name": "gitGraph-4MIJSDKK",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/gitGraph-4MIJSDKK.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/info-A6RAGUB7.mjs": {
+    "file": "assets/info-A6RAGUB7.Dk_UnJsh.js",
+    "name": "info-A6RAGUB7",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/info-A6RAGUB7.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/packet-AYTQ26CC.mjs": {
+    "file": "assets/packet-AYTQ26CC.cDTorpwc.js",
+    "name": "packet-AYTQ26CC",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/packet-AYTQ26CC.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/pie-WAS4IAKB.mjs": {
+    "file": "assets/pie-WAS4IAKB.DKaH3Bl-.js",
+    "name": "pie-WAS4IAKB",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/pie-WAS4IAKB.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/radar-RG4KPBEZ.mjs": {
+    "file": "assets/radar-RG4KPBEZ.BaHyO298.js",
+    "name": "radar-RG4KPBEZ",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/radar-RG4KPBEZ.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-74A4TZTK.mjs": {
+    "file": "assets/railroad-74A4TZTK.DTnpbVyO.js",
+    "name": "railroad-74A4TZTK",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-74A4TZTK.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-abnf-HS5TGJTU.mjs": {
+    "file": "assets/railroad-abnf-HS5TGJTU.OZwY6egu.js",
+    "name": "railroad-abnf-HS5TGJTU",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-abnf-HS5TGJTU.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-ebnf-LZEXJU2U.mjs": {
+    "file": "assets/railroad-ebnf-LZEXJU2U.5C3UZfWh.js",
+    "name": "railroad-ebnf-LZEXJU2U",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-ebnf-LZEXJU2U.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-peg-WCYAUIDC.mjs": {
+    "file": "assets/railroad-peg-WCYAUIDC.Cmzq1aVY.js",
+    "name": "railroad-peg-WCYAUIDC",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/railroad-peg-WCYAUIDC.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/treeView-Q6P3EWNA.mjs": {
+    "file": "assets/treeView-Q6P3EWNA.-_vd3alh.js",
+    "name": "treeView-Q6P3EWNA",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/treeView-Q6P3EWNA.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/treemap-WGGIJYW6.mjs": {
+    "file": "assets/treemap-WGGIJYW6.BevH7l8w.js",
+    "name": "treemap-WGGIJYW6",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/treemap-WGGIJYW6.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/wardley-WFR3VGLG.mjs": {
+    "file": "assets/wardley-WFR3VGLG.IKTISFtN.js",
+    "name": "wardley-WFR3VGLG",
+    "src": "node_modules/@mermaid-js/parser/dist/chunks/mermaid-parser.core/wardley-WFR3VGLG.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js"
+    ]
+  },
+  "node_modules/html2canvas-pro/dist/html2canvas-pro.esm.js": {
+    "file": "assets/html2canvas-pro.esm.Bqp3f1H6.js",
+    "name": "html2canvas-pro.esm",
+    "src": "node_modules/html2canvas-pro/dist/html2canvas-pro.esm.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/katex/dist/katex.mjs": {
+    "file": "assets/katex.Ch8fVruz.js",
+    "name": "katex",
+    "src": "node_modules/katex/dist/katex.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/abnfDiagram-VCTEODGH.mjs": {
+    "file": "assets/abnfDiagram-VCTEODGH.DKT5F4PE.js",
+    "name": "abnfDiagram-VCTEODGH",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/abnfDiagram-VCTEODGH.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-SVP7TREG.aT53-RD3.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/architectureDiagram-5GKGNRK7.mjs": {
+    "file": "assets/architectureDiagram-5GKGNRK7.74mc13O2.js",
+    "name": "architectureDiagram-5GKGNRK7",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/architectureDiagram-5GKGNRK7.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_cytoscape.esm.DhoIAgGw.js",
+      "src/components/chat/MermaidDiagram.vue",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/blockDiagram-I7D4REHJ.mjs": {
+    "file": "assets/blockDiagram-I7D4REHJ.u5O09nnA.js",
+    "name": "blockDiagram-I7D4REHJ",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/blockDiagram-I7D4REHJ.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_channel.3Xh2XBMi.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-5VM5RSS4.TOl2eSYi.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_graphlib.U2qWOteH.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/c4Diagram-7LVT6UL2.mjs": {
+    "file": "assets/c4Diagram-7LVT6UL2.Bhn2uFdA.js",
+    "name": "c4Diagram-7LVT6UL2",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/c4Diagram-7LVT6UL2.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/classDiagram-ZZMXUADV.mjs": {
+    "file": "assets/classDiagram-ZZMXUADV.C7i_B4go.js",
+    "name": "classDiagram-ZZMXUADV",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/classDiagram-ZZMXUADV.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "_chunk-TICWLB2K.ByHm_i8y.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/classDiagram-v2-VYDZK3BY.mjs": {
+    "file": "assets/classDiagram-v2-VYDZK3BY.C7i_B4go.js",
+    "name": "classDiagram-v2-VYDZK3BY",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/classDiagram-v2-VYDZK3BY.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "_chunk-TICWLB2K.ByHm_i8y.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/cose-bilkent-JH36ORCC.mjs": {
+    "file": "assets/cose-bilkent-JH36ORCC.BPWdFbGc.js",
+    "name": "cose-bilkent-JH36ORCC",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/cose-bilkent-JH36ORCC.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_cytoscape.esm.DhoIAgGw.js",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/cynefinDiagram-5FMLGOSQ.mjs": {
+    "file": "assets/cynefinDiagram-5FMLGOSQ.DV-tyiFP.js",
+    "name": "cynefinDiagram-5FMLGOSQ",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/cynefinDiagram-5FMLGOSQ.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/dagre-GXQ25YYZ.mjs": {
+    "file": "assets/dagre-GXQ25YYZ.B0phUj6Q.js",
+    "name": "dagre-GXQ25YYZ",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/dagre-GXQ25YYZ.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_graphlib.U2qWOteH.js",
+      "_dagre.DIMYfF6S.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/diagram-S7CK7UJ4.mjs": {
+    "file": "assets/diagram-S7CK7UJ4.C-IxXhan.js",
+    "name": "diagram-S7CK7UJ4",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/diagram-S7CK7UJ4.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-2Q5K7J3B.gDnPODNN.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/diagram-UQ7AKVKN.mjs": {
+    "file": "assets/diagram-UQ7AKVKN.CwdP6Z7L.js",
+    "name": "diagram-UQ7AKVKN",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/diagram-UQ7AKVKN.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/diagram-VSXAHHWV.mjs": {
+    "file": "assets/diagram-VSXAHHWV.C3pf3s8D.js",
+    "name": "diagram-VSXAHHWV",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/diagram-VSXAHHWV.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-FOHPRMQF.BJYpqlB0.js",
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/diagram-VX7I27RA.mjs": {
+    "file": "assets/diagram-VX7I27RA.CqedLUkU.js",
+    "name": "diagram-VX7I27RA",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/diagram-VX7I27RA.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_ordinal.BAxfPAgN.js",
+      "_defaultLocale.BFoDCU3G.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/diagram-Z3DM3KII.mjs": {
+    "file": "assets/diagram-Z3DM3KII.DezJasK-.js",
+    "name": "diagram-Z3DM3KII",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/diagram-Z3DM3KII.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/ebnfDiagram-PWID7BFC.mjs": {
+    "file": "assets/ebnfDiagram-PWID7BFC.BnLe7Q1q.js",
+    "name": "ebnfDiagram-PWID7BFC",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/ebnfDiagram-PWID7BFC.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-SVP7TREG.aT53-RD3.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/erDiagram-RLTQ6QDP.mjs": {
+    "file": "assets/erDiagram-RLTQ6QDP.JNrOtCnF.js",
+    "name": "erDiagram-RLTQ6QDP",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/erDiagram-RLTQ6QDP.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_channel.3Xh2XBMi.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/flowDiagram-HODETNUW.mjs": {
+    "file": "assets/flowDiagram-HODETNUW.CRNf187l.js",
+    "name": "flowDiagram-HODETNUW",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/flowDiagram-HODETNUW.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "_chunk-SHT3W25Y.C62S_Qpf.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/ganttDiagram-EL5Y4UJY.mjs": {
+    "file": "assets/ganttDiagram-EL5Y4UJY.ChiLMR8p.js",
+    "name": "ganttDiagram-EL5Y4UJY",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/ganttDiagram-EL5Y4UJY.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_linear.p4pQgZ-l.js",
+      "_init.C-OQMol4.js",
+      "_dist.-ZAtSSxn.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/gitGraphDiagram-WWUBYQGX.mjs": {
+    "file": "assets/gitGraphDiagram-WWUBYQGX.C6kSv2an.js",
+    "name": "gitGraphDiagram-WWUBYQGX",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/gitGraphDiagram-WWUBYQGX.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "_chunk-2Q5K7J3B.gDnPODNN.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/infoDiagram-27XIBGKW.mjs": {
+    "file": "assets/infoDiagram-27XIBGKW.D975vMGD.js",
+    "name": "infoDiagram-27XIBGKW",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/infoDiagram-27XIBGKW.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/ishikawaDiagram-5VMMS53U.mjs": {
+    "file": "assets/ishikawaDiagram-5VMMS53U.C-iA8dHE.js",
+    "name": "ishikawaDiagram-5VMMS53U",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/ishikawaDiagram-5VMMS53U.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_rough.esm.BdPdU-VR.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/journeyDiagram-3NMN7TZE.mjs": {
+    "file": "assets/journeyDiagram-3NMN7TZE.DfiDqY6h.js",
+    "name": "journeyDiagram-3NMN7TZE",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/journeyDiagram-3NMN7TZE.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_arc.mqMFpF4N.js",
+      "_chunk-5VM5RSS4.TOl2eSYi.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/kanban-definition-UXKFOSKX.mjs": {
+    "file": "assets/kanban-definition-UXKFOSKX.Bmo2uwib.js",
+    "name": "kanban-definition-UXKFOSKX",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/kanban-definition-UXKFOSKX.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-5VM5RSS4.TOl2eSYi.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/mindmap-definition-YA3MSWOX.mjs": {
+    "file": "assets/mindmap-definition-YA3MSWOX.C-7l4Lhd.js",
+    "name": "mindmap-definition-YA3MSWOX",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/mindmap-definition-YA3MSWOX.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/pegDiagram-XKGWAZYB.mjs": {
+    "file": "assets/pegDiagram-XKGWAZYB.BnP1LSxQ.js",
+    "name": "pegDiagram-XKGWAZYB",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/pegDiagram-XKGWAZYB.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-SVP7TREG.aT53-RD3.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/pieDiagram-E7YTZNPT.mjs": {
+    "file": "assets/pieDiagram-E7YTZNPT.CHdkTrJY.js",
+    "name": "pieDiagram-E7YTZNPT",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/pieDiagram-E7YTZNPT.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_ordinal.BAxfPAgN.js",
+      "_path.fybaL0A-.js",
+      "_dist.-ZAtSSxn.js",
+      "_arc.mqMFpF4N.js",
+      "_array.BifhSqXX.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/quadrantDiagram-AXDQQJYC.mjs": {
+    "file": "assets/quadrantDiagram-AXDQQJYC.CtGOYaNm.js",
+    "name": "quadrantDiagram-AXDQQJYC",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/quadrantDiagram-AXDQQJYC.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_linear.p4pQgZ-l.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/railroadDiagram-O6MQD6OU.mjs": {
+    "file": "assets/railroadDiagram-O6MQD6OU.nzIHNcoy.js",
+    "name": "railroadDiagram-O6MQD6OU",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/railroadDiagram-O6MQD6OU.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-SVP7TREG.aT53-RD3.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/requirementDiagram-BXWQKSXE.mjs": {
+    "file": "assets/requirementDiagram-BXWQKSXE.CqJk9Cqc.js",
+    "name": "requirementDiagram-BXWQKSXE",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/requirementDiagram-BXWQKSXE.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/sankeyDiagram-P5KCCOFB.mjs": {
+    "file": "assets/sankeyDiagram-P5KCCOFB.BJkDgtJO.js",
+    "name": "sankeyDiagram-P5KCCOFB",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/sankeyDiagram-P5KCCOFB.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_ordinal.BAxfPAgN.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/sequenceDiagram-WJ2MYXX4.mjs": {
+    "file": "assets/sequenceDiagram-WJ2MYXX4.Ddbzbzw_.js",
+    "name": "sequenceDiagram-WJ2MYXX4",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/sequenceDiagram-WJ2MYXX4.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_dist.-ZAtSSxn.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-2Q5K7J3B.gDnPODNN.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/sizeCapture-INFHLROL.mjs": {
+    "file": "assets/sizeCapture-INFHLROL.DxKTI2wh.js",
+    "name": "sizeCapture-INFHLROL",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/sizeCapture-INFHLROL.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/stateDiagram-D77RDMKH.mjs": {
+    "file": "assets/stateDiagram-D77RDMKH.D6T_UxTN.js",
+    "name": "stateDiagram-D77RDMKH",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/stateDiagram-D77RDMKH.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_line.BtNvN1kz.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_graphlib.U2qWOteH.js",
+      "_dagre.DIMYfF6S.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "_chunk-IMKFNOWR.CCguV3lP.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/stateDiagram-v2-MP3YSRHH.mjs": {
+    "file": "assets/stateDiagram-v2-MP3YSRHH.BNXECRIO.js",
+    "name": "stateDiagram-v2-MP3YSRHH",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/stateDiagram-v2-MP3YSRHH.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "_chunk-IMKFNOWR.CCguV3lP.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/swimlanes-42K2YHIH.mjs": {
+    "file": "assets/swimlanes-42K2YHIH.BMnNaU1r.js",
+    "name": "swimlanes-42K2YHIH",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/swimlanes-42K2YHIH.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/swimlanesDiagram-VR7AAH4N.mjs": {
+    "file": "assets/swimlanesDiagram-VR7AAH4N.DVJXDxff.js",
+    "name": "swimlanesDiagram-VR7AAH4N",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/swimlanesDiagram-VR7AAH4N.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_chunk-F27PBJKO.CNaVhi3J.js",
+      "_chunk-XXDRQBXY.Dc5eRvVR.js",
+      "_chunk-POPQ4Y6H.CSrMP9yD.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "_chunk-SHT3W25Y.C62S_Qpf.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/timeline-definition-24CTP7MA.mjs": {
+    "file": "assets/timeline-definition-24CTP7MA.BjiZynnC.js",
+    "name": "timeline-definition-24CTP7MA",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/timeline-definition-24CTP7MA.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_arc.mqMFpF4N.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/vennDiagram-4TSXK5OY.mjs": {
+    "file": "assets/vennDiagram-4TSXK5OY.CNUQwOD9.js",
+    "name": "vennDiagram-4TSXK5OY",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/vennDiagram-4TSXK5OY.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_rough.esm.BdPdU-VR.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/wardleyDiagram-VM6X3IG4.mjs": {
+    "file": "assets/wardleyDiagram-VM6X3IG4.BtPq3k_5.js",
+    "name": "wardleyDiagram-VM6X3IG4",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/wardleyDiagram-VM6X3IG4.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_mermaid-parser.core.CAei_dMh.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-JWPE2WC7.8F2Hykcr.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "node_modules/mermaid/dist/chunks/mermaid.core/xychartDiagram-S5SC5T6Z.mjs": {
+    "file": "assets/xychartDiagram-S5SC5T6Z.CGTNHY3i.js",
+    "name": "xychartDiagram-S5SC5T6Z",
+    "src": "node_modules/mermaid/dist/chunks/mermaid.core/xychartDiagram-S5SC5T6Z.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_linear.p4pQgZ-l.js",
+      "_ordinal.BAxfPAgN.js",
+      "_init.C-OQMol4.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_line.BtNvN1kz.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "src/components/chat/MermaidDiagram.vue"
+    ]
+  },
+  "src/assets/fonts/inter-400.woff2": {
+    "file": "assets/inter-400.BT1H-PT_.woff2",
+    "src": "src/assets/fonts/inter-400.woff2"
+  },
+  "src/assets/fonts/inter-500.woff2": {
+    "file": "assets/inter-500.kWhwEdDH.woff2",
+    "src": "src/assets/fonts/inter-500.woff2"
+  },
+  "src/assets/fonts/inter-600.woff2": {
+    "file": "assets/inter-600.B2Ssfs8e.woff2",
+    "src": "src/assets/fonts/inter-600.woff2"
+  },
+  "src/assets/fonts/inter-700.woff2": {
+    "file": "assets/inter-700.C2zfFY7I.woff2",
+    "src": "src/assets/fonts/inter-700.woff2"
+  },
+  "src/assets/fonts/source-serif-4-500.woff2": {
+    "file": "assets/source-serif-4-500.DtiXCzbi.woff2",
+    "src": "src/assets/fonts/source-serif-4-500.woff2"
+  },
+  "src/assets/fonts/source-serif-4-600.woff2": {
+    "file": "assets/source-serif-4-600.o3gjl2h6.woff2",
+    "src": "src/assets/fonts/source-serif-4-600.woff2"
+  },
+  "src/components/chat/ChartRenderer.vue": {
+    "file": "assets/ChartRenderer.0F3QzvVP.js",
+    "name": "ChartRenderer",
+    "src": "src/components/chat/ChartRenderer.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_logger.DWAUsdhB.js",
+      "_runtime-core.esm-bundler.B5e6V932.js",
+      "_ExpandableArtifact.NtIiaTCt.js",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "src/components/chat/MarkdownPreviewPanel.vue": {
+    "file": "assets/MarkdownPreviewPanel.bX7pSvSP.js",
+    "name": "MarkdownPreviewPanel",
+    "src": "src/components/chat/MarkdownPreviewPanel.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_runtime-core.esm-bundler.B5e6V932.js",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "src/components/chat/MermaidDiagram.vue": {
+    "file": "assets/MermaidDiagram.D2pwe6Do.js",
+    "name": "MermaidDiagram",
+    "src": "src/components/chat/MermaidDiagram.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_logger.DWAUsdhB.js",
+      "_preload-helper.BMu6p42G.js",
+      "_chunk-Y2CYZVJY.DsF7k-Jl.js",
+      "_src.Co18VCch.js",
+      "_chunk-DU6HZSFF.IolsZquu.js",
+      "_chunk-75Z2AOVW.CSfXUcth.js",
+      "_chunk-PWAF6VOD.CYVq9RiM.js",
+      "_chunk-GMAD6QVW.CZHXxTqE.js",
+      "_chunk-P2QGCYS3.BKKOBbIs.js",
+      "_chunk-4HAMMTFA.CowzGdfO.js",
+      "_chunk-GVQU2GXP.DNrqn8gP.js",
+      "_chunk-OSK3NFVY.CpQkqvk9.js",
+      "_graphlib.U2qWOteH.js",
+      "_chunk-L3NEJ4N5.EQDvhj10.js",
+      "_runtime-core.esm-bundler.B5e6V932.js",
+      "_ExpandableArtifact.NtIiaTCt.js",
+      "src/widget/panel/main.js"
+    ],
+    "dynamicImports": [
+      "node_modules/mermaid/dist/chunks/mermaid.core/dagre-GXQ25YYZ.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/swimlanes-42K2YHIH.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/cose-bilkent-JH36ORCC.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/sizeCapture-INFHLROL.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/c4Diagram-7LVT6UL2.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/flowDiagram-HODETNUW.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/swimlanesDiagram-VR7AAH4N.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/erDiagram-RLTQ6QDP.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/gitGraphDiagram-WWUBYQGX.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/ganttDiagram-EL5Y4UJY.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/infoDiagram-27XIBGKW.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/pieDiagram-E7YTZNPT.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/quadrantDiagram-AXDQQJYC.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/xychartDiagram-S5SC5T6Z.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/requirementDiagram-BXWQKSXE.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/sequenceDiagram-WJ2MYXX4.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/classDiagram-ZZMXUADV.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/classDiagram-v2-VYDZK3BY.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/stateDiagram-D77RDMKH.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/stateDiagram-v2-MP3YSRHH.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/journeyDiagram-3NMN7TZE.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/timeline-definition-24CTP7MA.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/mindmap-definition-YA3MSWOX.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/kanban-definition-UXKFOSKX.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/sankeyDiagram-P5KCCOFB.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/diagram-Z3DM3KII.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/diagram-UQ7AKVKN.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/blockDiagram-I7D4REHJ.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/diagram-S7CK7UJ4.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/architectureDiagram-5GKGNRK7.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/diagram-VSXAHHWV.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/ishikawaDiagram-5VMMS53U.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/vennDiagram-4TSXK5OY.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/diagram-VX7I27RA.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/wardleyDiagram-VM6X3IG4.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/cynefinDiagram-5FMLGOSQ.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/railroadDiagram-O6MQD6OU.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/ebnfDiagram-PWID7BFC.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/abnfDiagram-VCTEODGH.mjs",
+      "node_modules/mermaid/dist/chunks/mermaid.core/pegDiagram-XKGWAZYB.mjs"
+    ]
+  },
+  "src/components/chat/artifact/ArtifactModal.vue": {
+    "file": "assets/ArtifactModal.DaXE-5ot.js",
+    "name": "ArtifactModal",
+    "src": "src/components/chat/artifact/ArtifactModal.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_logger.DWAUsdhB.js",
+      "_runtime-core.esm-bundler.B5e6V932.js",
+      "src/widget/panel/main.js"
+    ]
+  },
+  "src/stores/notificationStore.js": {
+    "file": "assets/notificationStore.DUCzz906.js",
+    "name": "notificationStore",
+    "src": "src/stores/notificationStore.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/widget/panel/main.js"
+    ]
+  },
+  "src/utils/highlight.js": {
+    "file": "assets/highlight.CVXwhiFP.js",
+    "name": "highlight",
+    "src": "src/utils/highlight.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/widget/panel/main.js"
+    ]
+  },
+  "src/widget/main.js": {
+    "file": "assets/main.zfSl-hgt.js",
+    "name": "main",
+    "src": "src/widget/main.js",
+    "isEntry": true,
+    "imports": [
+      "_logger.DWAUsdhB.js",
+      "_session.CLMZ6g8L.js",
+      "_i18n.Ck3J7PG3.js",
+      "_preload-helper.BMu6p42G.js",
+      "__core.CbX482l6.js"
+    ],
+    "dynamicImports": [
+      "src/widget/panel/main.js",
+      "node_modules/html2canvas-pro/dist/html2canvas-pro.esm.js"
+    ],
+    "assets": [
+      "assets/inter-400.BT1H-PT_.woff2",
+      "assets/inter-500.kWhwEdDH.woff2",
+      "assets/inter-600.B2Ssfs8e.woff2",
+      "assets/inter-700.C2zfFY7I.woff2",
+      "assets/source-serif-4-500.DtiXCzbi.woff2",
+      "assets/source-serif-4-600.o3gjl2h6.woff2"
+    ]
+  },
+  "src/widget/panel/main.js": {
+    "file": "assets/main.By0HO_kE.js",
+    "name": "main",
+    "src": "src/widget/panel/main.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_logger.DWAUsdhB.js",
+      "_session.CLMZ6g8L.js",
+      "_i18n.Ck3J7PG3.js",
+      "_preload-helper.BMu6p42G.js",
+      "__core.CbX482l6.js",
+      "_runtime-core.esm-bundler.B5e6V932.js"
+    ],
+    "dynamicImports": [
+      "build/frappeUiCallShim.js",
+      "src/stores/notificationStore.js",
+      "src/utils/highlight.js",
+      "src/components/chat/ChartRenderer.vue",
+      "src/components/chat/MermaidDiagram.vue",
+      "src/components/chat/MarkdownPreviewPanel.vue"
+    ]
+  },
+  "style.css": {
+    "file": "assets/style.CCvbzWxR.css",
+    "src": "style.css"
+  }
+}
