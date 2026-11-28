@@ -237,8 +237,9 @@ ignore_links_on_delete = ["FAC Import Key Map"]
 # Authentication and authorization
 # --------------------------------
 
-# Demo relay: a chat turn's token signs in as the person who sent it, on the MCP URL only.
-auth_hooks = ["frappe_assistant_core.chat.demo_relay.turn_token_auth_hook"]
+# auth_hooks = [
+# "frappe_assistant_core.auth.validate"
+# ]
 
 # Request Hooks
 # -------------

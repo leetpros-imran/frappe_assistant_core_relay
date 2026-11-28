@@ -219,10 +219,11 @@ def _authenticate_mcp_request():
     # Demo relay: a token for one chat turn acts as the person who sent it, so
     # ERPNext applies that person's own permissions. Fails closed: an unknown or
     # ended token is a 401, never a fallback to another user.
-    from frappe_assistant_core.chat.demo_relay import TURN_TOKEN_PREFIX, user_for_turn_token
+    from frappe_assistant_core.chat.demo_relay import TURN_TOKEN_HEADER, user_for_turn_token
 
-    if auth_header.startswith("Bearer " + TURN_TOKEN_PREFIX):
-        turn_user = user_for_turn_token(auth_header[7:])
+    turn_token = frappe.request.headers.get(TURN_TOKEN_HEADER, "")
+    if turn_token:
+        turn_user = user_for_turn_token(turn_token)
         if turn_user:
             # nosemgrep: frappe-setuser — user bound server-side to a live turn token
             frappe.set_user(turn_user)

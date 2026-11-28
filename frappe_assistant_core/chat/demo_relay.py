@@ -29,6 +29,9 @@ WORKER_STALE_SECONDS = 60
 TURN_TIMEOUT_SECONDS = 1500
 KEY_TTL = 3600
 TURN_TOKEN_PREFIX = "facturn_"
+# Not the Authorization header: Frappe rejects any bearer token it does not know
+# before the MCP endpoint runs.
+TURN_TOKEN_HEADER = "X-FAC-Turn-Token"
 
 
 def _k(suffix: str, site: str | None = None) -> str:
@@ -384,27 +387,3 @@ def worker_status():
         return {"online": False}
     data = json.loads(_decode(seen))
     return {"online": time.time() - data["at"] < 90, **data}
-
-
-MCP_PATH = "/api/method/frappe_assistant_core.api.fac_endpoint.handle_mcp"
-
-
-def turn_token_auth_hook():
-    """Frappe auth hook: let a live turn token sign in, on the MCP URL only.
-
-    Frappe's own `validate_auth` rejects any bearer token it cannot find as an
-    OAuth token before the endpoint runs, so the token is checked here first.
-    Anywhere else on the site the token is worthless.
-    """
-    if frappe.session.user not in ("", "Guest"):
-        return
-    request = getattr(frappe.local, "request", None)
-    if request is None or request.path.rstrip("/") != MCP_PATH:
-        return
-    header = frappe.get_request_header("Authorization", "") or ""
-    if not header.startswith("Bearer " + TURN_TOKEN_PREFIX):
-        return
-    user = user_for_turn_token(header[7:])
-    if user:
-        # nosemgrep: frappe-setuser — user bound server-side to a live turn token
-        frappe.set_user(user)
