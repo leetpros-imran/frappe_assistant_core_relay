@@ -216,6 +216,23 @@ def _authenticate_mcp_request():
 
     auth_header = frappe.request.headers.get("Authorization", "")
 
+    # Demo relay: a token for one chat turn acts as the person who sent it, so
+    # ERPNext applies that person's own permissions. Fails closed: an unknown or
+    # ended token is a 401, never a fallback to another user.
+    from frappe_assistant_core.chat.demo_relay import TURN_TOKEN_PREFIX, user_for_turn_token
+
+    if auth_header.startswith("Bearer " + TURN_TOKEN_PREFIX):
+        turn_user = user_for_turn_token(auth_header[7:])
+        if turn_user:
+            # nosemgrep: frappe-setuser — user bound server-side to a live turn token
+            frappe.set_user(turn_user)
+            return turn_user
+        response = Response()
+        response.status_code = 401
+        response.headers["Content-Type"] = "application/json"
+        response.data = frappe.as_json({"error": "invalid_token", "message": "Turn token not valid"})
+        return response
+
     # Try OAuth Bearer token authentication first
     if auth_header.startswith("Bearer "):
         token = auth_header[7:]  # Remove "Bearer " prefix

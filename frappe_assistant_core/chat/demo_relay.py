@@ -15,6 +15,7 @@ the panel's gates open.
 from __future__ import annotations
 
 import json
+import secrets
 import time
 
 import frappe
@@ -27,6 +28,7 @@ OFFLINE_TIMEOUT_SECONDS = 12  # worker not seen recently: give up sooner
 WORKER_STALE_SECONDS = 60
 TURN_TIMEOUT_SECONDS = 1500
 KEY_TTL = 3600
+TURN_TOKEN_PREFIX = "facturn_"
 
 
 def _k(suffix: str, site: str | None = None) -> str:
@@ -258,7 +260,48 @@ def claim(worker_id: str | None = None, wait: int = 20):
         return None
     turn = json.loads(_decode(item[1]))
     r.set(_k(f"claimed:{turn['turn_id']}"), worker_id or "worker", ex=KEY_TTL)
+    turn["mcp_token"] = _issue_turn_token(r, turn)
     return turn
+
+
+# ---- turn tokens ---------------------------------------------------------
+# The worker's MCP calls run as the person who sent the message, never as one
+# shared AI user. Each claimed turn gets a random token bound to the turn's
+# sender, read from the turn the site queued itself. The token ends with the
+# turn: on its terminal event, or after TURN_TIMEOUT_SECONDS.
+
+
+def _issue_turn_token(r, turn) -> str:
+    token = TURN_TOKEN_PREFIX + secrets.token_urlsafe(32)
+    record = json.dumps({"user": turn.get("user"), "turn_id": turn["turn_id"]})
+    r.set(_k(f"turntok:{token}"), record, ex=TURN_TIMEOUT_SECONDS)
+    r.set(_k(f"turntok_of:{turn['turn_id']}"), token, ex=TURN_TIMEOUT_SECONDS)
+    return token
+
+
+def _revoke_turn_token(r, turn_id: str) -> None:
+    token = r.get(_k(f"turntok_of:{turn_id}"))
+    if token:
+        r.delete(_k(f"turntok:{_decode(token)}"))
+    r.delete(_k(f"turntok_of:{turn_id}"))
+
+
+def user_for_turn_token(token: str) -> str | None:
+    """The enabled user a live turn token acts as, or None."""
+    if not token.startswith(TURN_TOKEN_PREFIX):
+        return None
+    raw = _redis().get(_k(f"turntok:{token}"))
+    if not raw:
+        return None
+    try:
+        user = json.loads(_decode(raw)).get("user")
+    except (TypeError, ValueError):
+        return None
+    if not user or user == "Guest":
+        return None
+    if not frappe.db.get_value("User", {"name": user, "enabled": 1}, "name"):
+        return None
+    return user
 
 
 @frappe.whitelist(methods=["POST"])
@@ -281,6 +324,8 @@ def push_events(turn_id: str, session_id: str | None = None, events=None):
             continue
         event.setdefault("data", {})
         r.rpush(key, json.dumps(event, default=str))
+        if event["event"] in TERMINAL_EVENTS:
+            _revoke_turn_token(r, turn_id)
     r.expire(key, KEY_TTL)
     cancelled = bool(session_id and r.get(_k(f"cancel:{session_id}")))
     return {"cancel": cancelled}
@@ -339,3 +384,27 @@ def worker_status():
         return {"online": False}
     data = json.loads(_decode(seen))
     return {"online": time.time() - data["at"] < 90, **data}
+
+
+MCP_PATH = "/api/method/frappe_assistant_core.api.fac_endpoint.handle_mcp"
+
+
+def turn_token_auth_hook():
+    """Frappe auth hook: let a live turn token sign in, on the MCP URL only.
+
+    Frappe's own `validate_auth` rejects any bearer token it cannot find as an
+    OAuth token before the endpoint runs, so the token is checked here first.
+    Anywhere else on the site the token is worthless.
+    """
+    if frappe.session.user not in ("", "Guest"):
+        return
+    request = getattr(frappe.local, "request", None)
+    if request is None or request.path.rstrip("/") != MCP_PATH:
+        return
+    header = frappe.get_request_header("Authorization", "") or ""
+    if not header.startswith("Bearer " + TURN_TOKEN_PREFIX):
+        return
+    user = user_for_turn_token(header[7:])
+    if user:
+        # nosemgrep: frappe-setuser — user bound server-side to a live turn token
+        frappe.set_user(user)
